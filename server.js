@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://12344444.com/',
+  TARGET_URL: 'https://modular-constructions.build/proposal-projects/W0IcW0IcTxn96lsNOpzKveecaW0IcTxzKveecaW0IcTxn96lsNOpw5OYw5OYTxzKveecaW0IcTxn96lsNOpPROPOSAL',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
