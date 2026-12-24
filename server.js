@@ -23,7 +23,7 @@ const CONFIG = {
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
-  bidStart: '2026-12-14T09:08:00',
+  bidStart: '2026-12-24T09:08:00',
   biddingDays: 14,
 
   // --- IMAGES ---
